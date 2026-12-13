@@ -1,0 +1,59 @@
+{
+    "logo": {
+        "color": {
+            "1": "#cb9168",
+            "2": "#e2aa82",
+            "3": "#e5dec9",
+            "4": "#cb9168",
+            "5": "#e2aa82",
+            "6": "#e5dec9",
+            "7": "#cb9168",
+            "8": "#e2aa82",
+            "9": "#e5dec9"
+        },
+        "padding": {
+            "top": 1,
+            "right": 4
+        }
+    },
+    "display": {
+        "separator": "  \u00b7  ",
+        "color": {
+            "keys": "#cb9168",
+            "title": "#e2aa82",
+            "output": "#e5dec9",
+            "separator": "#cb9168"
+        }
+    },
+    "modules": [
+        "title",
+        "separator",
+        "os",
+        "host",
+        "kernel",
+        "uptime",
+        "packages",
+        "shell",
+        "display",
+        "de",
+        "wm",
+        "wmtheme",
+        "theme",
+        "icons",
+        "font",
+        "cursor",
+        "terminal",
+        "terminalfont",
+        "cpu",
+        "gpu",
+        "memory",
+        "swap",
+        "disk",
+        "localip",
+        "battery",
+        "poweradapter",
+        "locale",
+        "break",
+        "colors"
+    ]
+}
